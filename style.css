@@ -1,0 +1,168 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+#menu {
+  background-color: #9567c1;
+  padding: 35px 0px;
+  text-align: center;
+  position: fixed;
+  height: 25px;
+  width: 100%;
+  z-index: 10px;
+}
+
+
+#menu a {
+  color: white;
+  font-weight: bold;
+  margin: 10px;
+  text-decoration: none;
+  padding-top: 20px;
+}
+
+.section {
+  padding: 100px 20px;
+  height: 100vh;
+  text-align: center;
+}
+
+.section2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+h1 p {
+  color: purple;
+
+}
+
+.section p {
+  color: purple;
+}
+
+#section1 {
+  background-color: #DEBEF7;
+
+
+}
+
+#section2 {
+  background: #D2B9EB;
+}
+
+#section3 {
+  background-color: #CCA7EB;
+}
+
+#section2 h1 {
+  padding: 20px 0;
+}
+
+#section2 p {
+  padding: 20px 0;
+}
+
+#texto {
+  text-align: center;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#botao a {
+
+  background-color: #9567c1;
+  color: white;
+  padding-bottom: 10px 30px;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 100px;
+  text-decoration: none;
+
+}
+
+.botao :hover {
+  background-color: #674884;
+
+}
+
+.projeto {
+
+  width: 270px;
+  height: 200px;
+  background-color: mediumpurple;
+  border-radius: 5px;
+  padding: 25px;
+  color: white;
+  transition: transform 0.3s;
+}
+
+#rodape {
+  text-align: center;
+  padding: 15px 9px;
+  margin-top: 300px;
+  font-size: 25px;
+}
+
+#rodape a {
+  color: white;
+  text-decoration: none;
+}
+
+.contato {
+  padding: 5px;
+}
+
+
+#name {
+  padding-left: 7px;
+  width: 380px;
+  padding-top: 18px;
+  border-radius: 10px;
+  margin-top: 30px;
+  border: none;
+
+}
+
+#email {
+  padding-left: 7px;
+  width: 380px;
+  padding-top: 18px;
+  border-radius: 10px;
+  border: none;
+
+}
+
+#mensagem {
+  padding-left: 7px;
+  width: 380px;
+  padding-top: 18px;
+  border-radius: 10px;
+  border: none;
+}
+
+#whats {
+  padding-left: 7px;
+  width: 380px;
+  padding-top: 15px;
+  border-radius: 15px;
+  background-color: #9567c1;
+  color: white;
+  border: none;
+}
+
+.form-contato {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 20px auto;
+
+}
