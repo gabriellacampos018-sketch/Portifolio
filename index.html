@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Trabalho 1</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+  </head>
+
+  <body>
+    <div id="menu">
+      <a class="link" href="#section1"> Inicio </a>
+      <a class="link" href="#section2"> Projetos </a>
+      <a class="link" href="#section3"> Contato </a>
+    </div>
+
+    <div class="section" id="section1">
+      <div id="img">
+        <img src="/perfil.png" alt="Foto de perfil" class="foto" />
+      </div>
+      <h1>Gabriella</h1>
+      <br />
+      <h2>Desenvolvedor Web.</h2>
+      <br />
+      <p>
+        Bem-vindo ao meu portifólio! Aqui você encontra alguns dos meus<br />
+        projetos e um pouco da minha tragetória como programador
+      </p>
+      <br /><br />
+      <div id="botao">
+        <a href="#section2">Meus projetos</a>
+      </div>
+    </div>
+
+    <div class="section" id="section2">
+      <h1>Projetos</h1>
+      <p>Alguns trabalhos que desenvolvi:</p>
+      <div >
+        <div class="projeto" id="secao1">
+          <h1>Portifólio pessoal</h1>
+          <p>Meu site de apresentação profissional com informações e projetos.
+          <div id="botao">
+            <a href="#section3">Ver projeto</a></p>
+          </div>
+        </div>
+
+        <div class="projeto" id="secao2">
+          <h1>Loja virtual</h1>
+          <p>Protótipo de e-commerce com carrinho de compras em JavaScript.
+          <div id="botao">
+            <a href="#section3">Ver projeto</a></p>
+          </div>
+        </div>
+
+        <div class="projeto" id="secao3">
+          <h1>Dashborard de dados</h1>
+          <p>Painel interativo para visualização de métricas e gráficos.
+          <div id="botao">
+            <a href="#section3">Ver projeto</a></p>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+    <div class="section" id="section3">
+      <h1>Contato</h1>
+      <p>Entre em contato comigo pelo WhatsAPP preenchendo o formulario abaixo:
+      </p> 
+      
+            
+          <form class="form-contato" id="whatsappForm">
+            <input type="text" id="name" placeholder="Digite seu nome" required /> <br>
+            <input type="email" id="email" placeholder="Digite seu email" required /> <br>
+           <textarea id="mensagem" rows="4" placeholder="Digite sua mensagem" required></textarea> <br>
+            <button type="submit" id="whats">Enviar no WhatsAPP</button>            
+          </form>
+
+            
+
+      <div id="rodape">
+        <p>Me siga nas redes sociai:</p>
+        <a href="https://youtube.com" target="_blank">YouTube</a>
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+        <a href="https://facebook.com" target="_blank">Facebook</a>
+      </div>
+    </div>
+    
+    <script>
+      document.getElementById("whatsappForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        const nome = document.getElementById("name").value;
+        const email = document.getElementById("email").value;
+        const mensagem = document.getElementById("mensagem").value;
+
+        const texto = `Olá ,meu nome é ${nome} (${email}) e gostaria de falar: ${mensagem}`;
+        const url = `https://wa.me/5527992995825?=${encodeURIComponent(texto)}`;
+        window.open(url, "_blank");
+      });
+    </script>
+  </body>
+</html>
